@@ -13,9 +13,14 @@ Python & Data Science réalisés sur Google Colab.
 
 | TD | Sujet | Statut |
 |----|-------|--------|
-| [TD1](td01_enonce.ipynb) | Introduction à Git | :white_check_mark: |
-| [TD2](td02_enonce.ipynb) | Introduction à GitHub | :white_check_mark: |
-| TD3 | Les bases de Python | :x: |
+| [TD1](Copie%20de%20td01_enonce.ipynb) | Introduction à Git | :white_check_mark: |
+| [TD2](Copie%20de%20td02_enonce.ipynb) | Introduction à GitHub | :white_check_mark: |
+| [TD3](td03_enonce.ipynb) | Les bases de Python | :white_check_mark: |
+| [TD4](td04_enonce.ipynb) | Fonctions et NumPy | :white_check_mark: |
+| [TD5](td05_enonce.ipynb) | Matplotlib, dictionnaires et pandas | :white_check_mark: |
+| [TD6](td06_enonce.ipynb) | Logique, flux de contrôle, filtrage et boucles | :white_check_mark: |
+| [TD7](td07_enonce.ipynb) | Étude de cas et mini-projet Netflix | :white_check_mark: |
+| [TD8](td08_enonce.ipynb) | Pandas, agrégation et transformation | :white_check_mark: |
 
 ## Crédits
 
